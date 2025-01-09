@@ -1,6 +1,3 @@
-
-***
-
 Follow us on socials for updates:
 
 * [Instagram](https://www.instagram.com/breadmodular/)
