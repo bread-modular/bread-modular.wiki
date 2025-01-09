@@ -37,11 +37,12 @@ Control Voltage (CV) & Gate signals must operate across the full voltage range o
 
 Modules are designed to draw power directly from breadboard rails. The top positive rail supplies 3.3V, while the bottom positive rail is connected to ground. Two 5-pin arrays with a standard 2.54mm spacing is used for these connections.
 
-A schematic diagram and example images of the pin layout should be included here.
+<img width="598" alt="Screenshot 2025-01-09 at 19 55 27" src="https://github.com/user-attachments/assets/b4e4f001-5121-43b4-9c11-b15d47b98535" />
 
 Modules must include two mounting holes supporting M3 screws — one at the top and one at the bottom of the PCB. Refer PCB designs for exact dimensions.
 
-Each module must adhere to a minimum dimension (1B) defined in the specifications. Larger modules can be designed as multiples of this base dimension. Refer to the provided KiCad PCB design files or Gerber files for precise measurements.
+Each module must adhere to a minimum dimension (1B) defined in the specifications. (refer the [blank module](https://github.com/bread-modular/bread-modular/tree/main/modules/blank) KiCad files for dimensions)
+Larger modules can be designed as multiples of this base dimension. Refer to the provided KiCad PCB design files or Gerber files for precise measurements.
 
 
 
