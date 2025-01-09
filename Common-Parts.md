@@ -41,6 +41,6 @@ We use patch cables designed for breadboards to ensure ease of use and cost effi
 
 Vactrols are occasionally used for voltage control in various electronic designs. These components are not widely available in electronic stores. The following sources are recommended:
 
-* **VTL5C3:** Available at [Synthrotek](: https://store.synthrotek.com/VTL5C3-Vactrol-Optocoupler_p_792.html) (fast shipping)
-* **VTL5C3 (AliExpress):** Same as above, but cheaper (https://www.aliexpress.com/w/wholesale-vtl5c3.html?osf=auto_suggest)
+* **VTL5C3:** Available at [Synthrotek](https://store.synthrotek.com/VTL5C3-Vactrol-Optocoupler_p_792.html) (fast shipping)
+* **VTL5C3 (AliExpress):** Same as above, but [cheaper](https://www.aliexpress.com/w/wholesale-vtl5c3.html?osf=auto_suggest)
 * **Xvive Vactrols:** Difficult to source and often expensive
