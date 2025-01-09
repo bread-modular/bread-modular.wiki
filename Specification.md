@@ -41,7 +41,8 @@ Modules are designed to draw power directly from breadboard rails. The top posit
 
 Modules must include two mounting holes supporting M3 screws — one at the top and one at the bottom of the PCB. Refer PCB designs for exact dimensions.
 
-Each module must adhere to a minimum dimension (1B) defined in the specifications. (refer the [blank module](https://github.com/bread-modular/bread-modular/tree/main/modules/blank) KiCad files for dimensions)
+Each module must adhere to a minimum dimension (1B) defined in the specifications. (refer the [blank module](https://github.com/bread-modular/bread-modular/tree/main/modules/blank) KiCad files for dimensions).
+
 Larger modules can be designed as multiples of this base dimension. Refer to the provided KiCad PCB design files or Gerber files for precise measurements.
 
 
