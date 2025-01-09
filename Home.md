@@ -6,6 +6,7 @@ Bread Modular is an open-source hardware modular synthesizer format designed to 
 ### Key Features
 
 * **Modular Design:** Just like Eurorack
+* **Minimal Design:** Cost Effective
 * **USB-Powered:** It can be portable
 * **Modular MIDI Support:** Use MIDI to communicate between modules (still supports CV & Gate)
 * **Analog and Digital Signal Paths:** It’s your choice 
