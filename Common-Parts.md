@@ -15,3 +15,32 @@ These are standard 2.54mm pin header sockets. Depending on the module, you may r
 * [Ideal Component](https://www.tangiblewaves.com/store/p123/10_x_PATCH_SOCKETS.html) (from AE Modular) - It fits very well with jumper cables.
 * [Alternative on Ali-Express](https://www.aliexpress.com/item/4000389225091.html?spm=a2g0o.order_list.order_list_main.18.41c11802QuiOUe)
 * [Standard 2.54mm Sockets on Ali Express](https://www.aliexpress.com/w/wholesale-2.54-headers-sockets-female.html?spm=a2g0o.productlist.search.0) - You may choose 40pin or 5pin arrays.
+
+
+## Potentiometers
+
+We use a specialized type of potentiometer designed for direct soldering onto PCBs.
+
+You can source these from the following suppliers:
+
+> Depending on the module, select potentiometers with the appropriate resistance. Common values include 50K, 1M, 500K, and occasionally 10K or 1K.
+
+* **Song Huei:** High-quality potentiometers (via [Thonk UK](https://www.thonk.co.uk/shop/ttpots/))
+* **Standard RV09:** Available on [AliExpress](https://www.aliexpress.com/w/wholesale-Rv09.html?osf=direct)
+* **Knobs:** Compatible knobs are [available from Thonk](https://www.thonk.co.uk/shop/tall-trimmer-toppers/)
+* **AE Modular:** Offers [knobs](https://www.tangiblewaves.com/store/p112/10_x_KNOBS.html) and potentiometers
+
+## Patch Cables
+
+We use patch cables designed for breadboards to ensure ease of use and cost efficiency. Standard breadboard jumper cables may not always be ideal. Instead, consider these options:
+
+* **Best Option:** [AE Modular Patch Cables](https://www.tangiblewaves.com/store/p74/Patchwires_Starter_Set_%2810%2C_17%2C_25%2C_40_cm%2C_6_of_each%29.html)
+* **DuPont Wires - 22 AWG:** male-male cables on [AliExpress](https://www.aliexpress.com/w/wholesale-Dupont-2.54mm-Cable-22-awg-male.html?osf=direct)
+
+## Vactrols
+
+Vactrols are occasionally used for voltage control in various electronic designs. These components are not widely available in electronic stores. The following sources are recommended:
+
+* **VTL5C3:** Available at [Synthrotek](: https://store.synthrotek.com/VTL5C3-Vactrol-Optocoupler_p_792.html) (fast shipping)
+* **VTL5C3 (AliExpress):** Same as above, but cheaper (https://www.aliexpress.com/w/wholesale-vtl5c3.html?osf=auto_suggest)
+* **Xvive Vactrols:** Difficult to source and often expensive
