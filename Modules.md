@@ -10,4 +10,10 @@ There are also a couple of programmable modules where you can customise as you w
 * [line_in](https://github.com/bread-modular/bread-modular/tree/main/modules/line_in) - Stereo line-in with 3.5mm socket
 * [line_out](https://github.com/bread-modular/bread-modular/tree/main/modules/line_out) - Stereo line-out with 3.5mm socket
 * [head_out](https://github.com/bread-modular/bread-modular/tree/main/modules/head_out) - Headphone out with 3.5mm socket
-* [imix](https://github.com/bread-modular/bread-modular/tree/main/modules/head_out) - Compact 4-channel mixer
+* [imix](https://github.com/bread-modular/bread-modular/tree/main/modules/imix) - Compact 4-channel mixer
+* [midi](https://github.com/bread-modular/bread-modular/tree/main/modules/midi) - MIDI host (3.5mm) with gate & modular MIDI support
+* [mco](https://github.com/bread-modular/bread-modular/tree/main/modules/mco) - MIDI controlled oscillator with 2 square wave generators
+* [8bit](https://github.com/bread-modular/bread-modular/tree/main/modules/8bit) - Programmable 8-bit audio generator (firmwares: sampler, unison)
+* [wave](https://github.com/bread-modular/bread-modular/tree/main/modules/wave) - Analog waveform generator (great for LFOs, fixed tones)
+* [noise](https://github.com/bread-modular/bread-modular/tree/main/modules/noise) - A noise & random generator
+* 
