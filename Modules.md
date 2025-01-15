@@ -4,7 +4,7 @@ There are also a couple of programmable modules where you can customise as you w
 
 > As of right now, all of the [modules](https://github.com/bread-modular/bread-modular/tree/main/modules) (except [depreciated](https://github.com/bread-modular/bread-modular/tree/main/modules/_deprecated)) are working and functional. But they are being fine-tuned for the first stable release. (Which is scheduled on March 1st)
 
-## List of Modules
+## Essential Modules
 
 * [base](https://github.com/bread-modular/bread-modular/tree/main/modules/usb_power) - A base for holding 12 modules with built-in USB-C power supply
 * [usb_power](https://github.com/bread-modular/bread-modular/tree/main/modules/usb_power) - Power all the modules via USB (If above base in not used)
