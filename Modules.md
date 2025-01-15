@@ -32,3 +32,8 @@ There are also a couple of programmable modules where you can customise as you w
 
 * [blank](https://github.com/bread-modular/bread-modular/tree/main/modules/blank) - A blank module with KiCad files.
 * [rv_base](https://github.com/bread-modular/bread-modular/tree/main/modules/blank) - A module with two potentiometers
+
+## Planned Modules
+
+* 16bit - ESP32 powered 16-bit audio generator with 2MB RAM
+* Daisy - A wrapper module for Daisy Seed
