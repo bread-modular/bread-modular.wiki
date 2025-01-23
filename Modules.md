@@ -6,7 +6,7 @@ There are also a couple of programmable modules where you can customise as you w
 
 ## Essential Modules
 
-* [base](https://github.com/bread-modular/bread-modular/tree/main/modules/usb_power) - A base for holding 12 modules with built-in USB-C power supply
+* [base](https://github.com/bread-modular/bread-modular/tree/main/modules/base) - A base for holding 12 modules with built-in USB-C power supply
 * [usb_power](https://github.com/bread-modular/bread-modular/tree/main/modules/usb_power) - Power all the modules via USB (If above base in not used)
 * [line_in](https://github.com/bread-modular/bread-modular/tree/main/modules/line_in) - Stereo line-in with 3.5mm socket
 * [line_out](https://github.com/bread-modular/bread-modular/tree/main/modules/line_out) - Stereo line-out with 3.5mm socket
